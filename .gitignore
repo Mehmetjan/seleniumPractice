@@ -1,1 +1,25 @@
-/.metadata/
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+
+# Build outputs & caches
+bin/
+target/
+build/
+dist/
+*.class
+
+# IDE metadata
+.classpath
+.project
+.settings/
+.metadata/
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
